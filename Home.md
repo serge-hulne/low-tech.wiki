@@ -14,3 +14,11 @@ STORING ENERGY WITHOUT THE USE OF BATTERIES
 
 1. CONVERTING ELECTRICITY TO HYDROGEN (ELECTROLYSIS).
 2. CONVERTING ELECTRICITY TO MECHANICAL ENERGY (and storing mechanical energy as in point I)
+
+
+External links
+===
+
+1. http://eduscol.education.fr/cdi/actualites/archives/2013/wikididerot
+
+2. https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition
