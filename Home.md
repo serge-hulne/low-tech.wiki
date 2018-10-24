@@ -25,3 +25,6 @@ EXTERNAL LINKS:
 1. http://eduscol.education.fr/cdi/actualites/archives/2013/wikididerot
 
 2. https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition
+
+3.
+http://www.smartgrids-cre.fr/index.php?p=stockage-technologies
