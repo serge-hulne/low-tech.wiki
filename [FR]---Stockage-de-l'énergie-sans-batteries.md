@@ -23,14 +23,18 @@ STOCKAGE D'ÉNERGIE SANS UTILISER DE BATTERIES
 LIENS :
 ===
 
-### Liens techniques
-1.  http://www.smartgrids-cre.fr/index.php?p=stockage-technologies
-2. https://www.enea-consulting.com/wp-content/uploads/2015/05/ENEA-Consulting-Le-Stockage-dEnergie1.pdf
-3. https://jancovici.com/transition-energetique/renouvelables/est-ce-facile-de-stocker-lenergie/
+### Principes
+1. http://www.cea.fr/comprendre/Pages/energies/renouvelables/essentiel-sur-stockage-stationnaire-energie.aspx
 
-### Liens didactiques
+### Applications
+1. https://jancovici.com/transition-energetique/renouvelables/est-ce-facile-de-stocker-lenergie/
+2. http://www.smartgrids-cre.fr/index.php?p=stockage-technologies
+3. https://www.enea-consulting.com/wp-content/uploads/2015/05/ENEA-Consulting-Le-Stockage-dEnergie1.pdf
+
+### Vularisation
+1. https://www.connaissancedesenergies.org/fiche-pedagogique/stockage-de-l-energie
+2. https://s3-eu-west-1.amazonaws.com/academie-technologies-staging/academie-technologies-siteweb/fileadmin/templates/PDF/10_questions/10QuestionsJDhers.pdf
+
+### Introduction (Niveau école/collège)
 1. http://www.lycee-ferry-versailles.fr/si-new/2_4_stockage/cours_stockage_energie_v5.pdf
-2. https://www.connaissancedesenergies.org/fiche-pedagogique/stockage-de-l-energie
-3. http://www.cea.fr/comprendre/Pages/energies/renouvelables/essentiel-sur-stockage-stationnaire-energie.aspx
-4. https://s3-eu-west-1.amazonaws.com/academie-technologies-staging/academie-technologies-siteweb/fileadmin/templates/PDF/10_questions/10QuestionsJDhers.pdf
-5. http://cm1cm2.ceyreste.free.fr/formes.html
+2. http://cm1cm2.ceyreste.free.fr/formes.html
