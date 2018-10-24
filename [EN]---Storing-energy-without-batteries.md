@@ -30,7 +30,7 @@ CONNECTIONS :
 
 ### Didactic links
 1. http://www.lycee-ferry-versailles.fr/si-new/2_4_stockage/cours_stockage_energie_v5.pdf
-2. https://www.connaissancedesenergies.org/fiche- pedagogique / storage-of-energy
+2. https://www.connaissancedesenergies.org/fiche-pedagogique/stockage-de-l-energie
 3. http://www.cea.fr/comprendre/Pages/energies/renouvelables/essential-sur-stockage-stationnaire-energie.aspx
 4. https://s3-eu-west-1.amazonaws.com/academy-technologies-staging/academy-technologies-siteweb/fileadmin/templates/PDF/10_questions/10QuestionsJDhers.pdf
 5. http://cm1cm2.ceyreste.free.fr/forms.html
