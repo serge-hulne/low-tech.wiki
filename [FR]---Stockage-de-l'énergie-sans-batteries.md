@@ -13,7 +13,7 @@ LIENS :
 2. http://www.smartgrids-cre.fr/index.php?p=stockage-technologies
 3. https://www.enea-consulting.com/wp-content/uploads/2015/05/ENEA-Consulting-Le-Stockage-dEnergie1.pdf
 
-### Vularisation
+### Vulgarisation
 1. https://www.connaissancedesenergies.org/fiche-pedagogique/stockage-de-l-energie
 2. https://s3-eu-west-1.amazonaws.com/academie-technologies-staging/academie-technologies-siteweb/fileadmin/templates/PDF/10_questions/10QuestionsJDhers.pdf
 
